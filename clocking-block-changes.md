@@ -1,9 +1,9 @@
 
-**Synchronous Reset and Asynchronous Reset  **
+**Synchronous Reset and Asynchronous Reset**
 
 Reset is a signal that is used to initialize the hardware and  the design does not have self initialization.  
 
-**Synchronous reset  **
+**Synchronous reset**
 
 Synchronous reset  is sampled  only with respect to clock event. When reset is enabled, it will be effective only after next active clock edge.    
 
