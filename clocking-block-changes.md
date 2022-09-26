@@ -1,5 +1,5 @@
 
-**Synchronous Reset**
+**Reset**
 
 Reset is a signal that is used to initialize the hardware and  the design does not have self initialization.  
 
