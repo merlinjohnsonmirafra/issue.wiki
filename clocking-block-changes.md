@@ -15,7 +15,7 @@ endmodule
 
 Here , we can see that out1 will be changed only with the posedge of clk. So  the reset will be wide enough  to be captured for next posedge clk.  
 
-Clocking block is mainly used in test bench side to aviod race between DUT and TB.  
+Clocking block is mainly used in test bench side to avoid race between DUT and TB. The effect of sampling in reset can be synchronous or asynchronous depend upon the design.
 
 **Note:** `The clocking block is only designed to handle synchronous reset` - it should  happen only be based on clock event. Reset in clocking block  should be handled elsewhere. If the clocking block outputs are variables, you can procedurally assign them outside of a clocking block on a reset.
 
