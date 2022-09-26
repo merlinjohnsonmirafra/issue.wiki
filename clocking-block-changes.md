@@ -17,7 +17,9 @@ Here , we can see that out1 will be changed only with the posedge of clk. So  th
 
 Clocking block is mainly used in test bench side to avoid race between DUT and TB. The effect of sampling in reset can be synchronous or asynchronous depend upon the design.
 
-**Note:** `The clocking block is only designed to handle synchronous reset` - it should  happen only be based on clock event. Reset in clocking block  should be handled elsewhere. If the clocking block outputs are variables, you can procedurally assign them outside of a clocking block on a reset.  
+**Note:** `The clocking block is only designed to handle synchronous reset` - it should  happen only be based on clock event. Reset in clocking block  should be handled elsewhere. If the clocking block outputs are variables, you can procedurally assign them outside of a clocking block on a reset.    
+
+**Modport**
 
 **Asynchronous Reset**  
 
@@ -31,6 +33,6 @@ In asynchronous reset sampling is  done by independent of clk. When reset is ena
 
 In asynchronous whenever there is a posedge of clock or posedge of reset happens, then  out1 will be changed.  
 
-Note: In Modport, the design can handled with asynchronous reset. The asynchronous reset will be happen at any time.
+**Note:** `In Modport, the design can handled with asynchronous reset.` The asynchronous reset will be happen at any time.
 
 
