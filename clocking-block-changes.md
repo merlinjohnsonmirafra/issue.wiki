@@ -1,0 +1,21 @@
+
+Synchronous Reset and Asynchronous Reset  
+
+Reset is a signal that is used to initialize the hardware and  the design does not have self initialization.  
+
+Synchronous reset  
+
+Synchronous reset  is sampled  only with respect to clock event. When reset is enabled, it will be effective only after next active clock edge.    
+
+module synchronous_reset (input logic clk, rst, in1, output logic out1)  
+always @(posedge clk)  
+  if(rst) out1 <= 1'b0;  
+  else out1 <= in1;  
+endmodule     
+
+Here , we can see that out1 will be changed only with the posedge of clk. So  the reset will be wide enough  to be captured for next posedge clk.  
+
+Clocking block is mainly used in test bench side to aviod race between DUT and TB.  
+
+**Note:** `The clocking block is only designed to handle synchronous reset` - it should  happen only be based on clock event. Reset in clocking block  should be handled elsewhere. If the clocking block outputs are variables, you can procedurally assign them outside of a clocking block on a reset.
+
